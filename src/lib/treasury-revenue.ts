@@ -92,7 +92,7 @@ export const REVENUE_CHANNELS: RevenueChannelStatus[] = [
   {
     id: "agent-kit",
     name: "Solana Agent Kit, ElizaOS & MCP Integrations",
-    model: "4 MCP tools at /api/mcp. The agent toolkit is in the repo, not on npm yet",
+    model: "6 MCP tools at /api/mcp. The agent toolkit is in the repo, not on npm yet",
     status: "live",
     verifyHref: "/agents/docs",
   },
